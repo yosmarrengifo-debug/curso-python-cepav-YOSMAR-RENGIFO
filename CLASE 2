@@ -1,19 +1,67 @@
-#1 Calculadora Simple:
-num1 = float(input("Escriba el Primer Número: "))
-num2 = float(input("Escriba el Segundo Número: "))
-Ope = input("Escoja uno de los Siguientes Operadores: +, -, *, /: ")
+# 1 CALCULADORA SIMPLE:
+print ("CALCULADORA") 
+   
+NUM1 = float (input("Escriba el Primer Número:\n  "))
+NUM2 = float(input("Escriba el Segundo Número:\n  "))
+Ope = input("Escoja uno de los Siguientes Operadores: +, -, *, /:\n  ")
         
-        if Ope=="+":
-            print ("Resultado: ", num1+num2)
-        elif Ope=="-":
-            print ("Resultado: ", num1-num2)
-        elif Ope=="*":
-            print ("Resultado: ", num1*num2)
-        elif Ope=="/":
-            print ("Resultado: ", num1/num2)
-        else:
-            print("ERROR")
+if Ope == "+":
+    print ("Resultado:\n ", NUM1 + NUM2)
+elif Ope == "-":
+    print ("Resultado:\n  ", NUM1 - NUM2)
+elif Ope == "*":
+    print ("Resultado:\n  ", NUM1 * NUM2)
+elif Ope == "/":
+    print("Resultado:\n  ", NUM1 / NUM2)
+else:
+    print("ERROR")
 
 
-#2 Área de un Triángulo
+
+#2 ÁREA DE UN TRIÁNGULO:   
+print("CALCULAR EL ÁREA DE UN TRIÁNGULO")
+
+Base = float (input("Indique la Base del Triángulo:\n  "))
+Altura = float (input("Indique la Altura del Triángulo:\n  "))
+
+Area = (Base * Altura) / 2 
+print ("Área del Triángulo:\n  ", Area)
+
+
+
+#3 CONVERSIÓN DE TEMPERATURA:   
+print ("CONVERSIÓN DE TEMPERATURA EN GRADOS CELSIOS A GRADOS FAHRENHEIT")
+ 
+Cels = float(input("Indique la temperatura en °C que desea convertir:\n  "))
+
+Fah = (Cels * 9/5) + 32
+print ("El resultado en grados Fahrenheit es:\n  ", Fah)
+
+
+
+#4 NÚMERO PAR O IMPAR
+print ("DETERMINAR SI EL NÚMERO ES PAR O IMPAR")
+
+NUM = float (input("Escriba el número:\n  "))
+PoI = NUM % 2
+
+if PoI == 0:
+    print ("El número es Par")
+elif PoI == 1:
+    print ("El número es Impar")
+
+
+
+#5 MAYOR DE DOS NÚMEROS
+print ("DETERMINAR CUAL ES MAYOR Y CUAL ES MENOR")
+
+NUM1 = int (input("Escriba el Primer Número:\n  "))
+NUM2 = int (input("Escriba el Segundo Número:\n  "))
+
+if NUM1 > NUM2:
+    print (NUM1, "es mayor que", NUM2)
+elif NUM1 < NUM2:
+    print (NUM1, "es menor que", NUM2)
+else:
+    print (NUM1, "es igual que", NUM2)
     
