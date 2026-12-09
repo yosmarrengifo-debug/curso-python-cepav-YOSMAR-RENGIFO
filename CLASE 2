@@ -1,1 +1,16 @@
 #1 Calculadora Simple:
+num1 = float(input("Escriba el Primer Número: "))
+num2 = float(input("Escriba el Segundo Número: "))
+Ope = input("Escoja uno de los Siguientes Operadores: +, -, *, /: ")
+        
+        if Ope=="+":
+            print ("Resultado: ", num1+num2)
+        elif Ope=="-":
+            print ("Resultado: ", num1-num2)
+        elif Ope=="*":
+            print ("Resultado: ", num1*num2)
+        elif Ope=="/":
+            print ("Resultado: ", num1/num2)
+        else:
+            print("ERROR")
+    
