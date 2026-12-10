@@ -2,7 +2,7 @@
 print ("CALCULADORA") 
    
 NUM1 = float (input("Escriba el Primer Número:\n  "))
-NUM2 = float(input("Escriba el Segundo Número:\n  "))
+NUM2 = float (input("Escriba el Segundo Número:\n  "))
 Ope = input("Escoja uno de los Siguientes Operadores: +, -, *, /:\n  ")
         
 if Ope == "+":
@@ -12,9 +12,9 @@ elif Ope == "-":
 elif Ope == "*":
     print ("Resultado:\n  ", NUM1 * NUM2)
 elif Ope == "/":
-    print("Resultado:\n  ", NUM1 / NUM2)
+    print ("Resultado:\n  ", NUM1 / NUM2)
 else:
-    print("ERROR")
+    print ("ERROR")
 
 
 
@@ -64,4 +64,46 @@ elif NUM1 < NUM2:
     print (NUM1, "es menor que", NUM2)
 else:
     print (NUM1, "es igual que", NUM2)
+
+
+
+#6 AÑO BISIESTO
+
+
+
+#7 CALCULADORA DE DESCUENTO
+print ("CALCULE EL DESCUENTO DE SU PRODUCTO")
+
+PRE = float (input("Indique el precio del producto:\n  "))
+POR = float (input("Indique el % del descuento del producto:\n  "))
+
+TOTAL = PRE * (POR / 100)
+print ("El precio total es:\n  ", TOTAL)
+
+
+
+#8 ÍNDICE DE MASA CORPORAL (IMC)
+print ("CALCULE SU ÍNDICE DE MASA CORPORAL")
+
+PESO = float (input("Indique su peso en kg:\n  "))
+ALTURA = float (input("Índique su altura en m:\n  "))
+
+IMC = PESO / (ALTURA ** 2)
+print ("Su IMC es:\n  ", IMC)
+
+
+
+#9 PROMEDIO DE NOTAS
+print  ("CALCULE SU PROMEDIO")
+
+NOT1 = float (input("Indique la primera nota:\n  "))
+NOT2 = float (input("Indique la segunda nota:\n  "))
+NOT3 = float (input("Indique la tercera nota:\n  "))
+
+PRO = (NOT1 + NOT2 + NOT3) / 3
+print ("Su promedio es:\n  ", PRO)
+
+
+
+#10 DURACIÓN EN SEGUNDOS 
     
