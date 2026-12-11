@@ -68,6 +68,16 @@ else:
 
 
 #6 AÑO BISIESTO
+print ("CALCULE SI EL AÑO ES BISIESTO O NO")
+    
+AÑO = int (input("Indique el año que desea calcular:\n  "))
+A = AÑO % 4
+
+if A == 0:
+    print ("El año es bisiesto")
+elif A == 1:
+    print ("El año no es bisiesto")
+
 
 
 
@@ -106,4 +116,15 @@ print ("Su promedio es:\n  ", PRO)
 
 
 #10 DURACIÓN EN SEGUNDOS 
+print ("CALCULE LA DURACIÓN DE SU TIEMPO EN SEGUNDOS")
+
+HORA = float (input("Cuantas horas son:\n  "))
+MIN = float (input("Cuantos minutos son:\n  "))
+SEG = float (input("Cuantos segundo son:\n  "))
+
+H = HORA * 3600
+M = MIN * 60
+TOTAL = H + M + SEG
+print ("La duración total en segundos es:\n  ", TOTAL)
+ 
     
