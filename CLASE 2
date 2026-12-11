@@ -71,13 +71,14 @@ else:
 print ("CALCULE SI EL AÑO ES BISIESTO O NO")
     
 AÑO = int (input("Indique el año que desea calcular:\n  "))
-A = AÑO % 4
+CALCULO1 = AÑO % 4
+CALCULO2 = AÑO % 100
+CALCULO3 = AÑO % 400
 
-if A == 0:
+if CALCULO1 == 0 and CALCULO2 != 0 or CALCULO3 == 0:
     print ("El año es bisiesto")
-elif A == 1:
+else:
     print ("El año no es bisiesto")
-
 
 
 
