@@ -1,0 +1,12 @@
+#5 MAYOR DE DOS NÚMEROS
+print ("DETERMINAR CUAL ES MAYOR Y CUAL ES MENOR")
+
+NUM1 = int (input("Escriba el Primer Número:\n  "))
+NUM2 = int (input("Escriba el Segundo Número:\n  "))
+
+if NUM1 > NUM2:
+    print (NUM1, "es mayor que", NUM2)
+elif NUM1 < NUM2:
+    print (NUM1, "es menor que", NUM2)
+else:
+    print (NUM1, "es igual que", NUM2)
