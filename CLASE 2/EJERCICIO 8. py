@@ -1,0 +1,8 @@
+#8 ÍNDICE DE MASA CORPORAL (IMC)
+print ("CALCULE SU ÍNDICE DE MASA CORPORAL")
+
+PESO = float (input("Indique su peso en kg:\n  "))
+ALTURA = float (input("Índique su altura en m:\n  "))
+
+IMC = PESO / (ALTURA ** 2)
+print ("Su IMC es:\n  ", IMC)
