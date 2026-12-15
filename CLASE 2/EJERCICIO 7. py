@@ -1,0 +1,9 @@
+#7 CALCULADORA DE DESCUENTO
+
+print ("CALCULE EL DESCUENTO DE SU PRODUCTO")
+
+PRE = float (input("Indique el precio del producto:\n  "))
+POR = float (input("Indique el % del descuento del producto:\n  "))
+
+TOTAL = PRE * (POR / 100)
+print ("El precio total es:\n  ", TOTAL)
