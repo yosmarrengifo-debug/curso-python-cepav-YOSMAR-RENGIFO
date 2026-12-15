@@ -1,0 +1,7 @@
+#3 CONVERSIÓN DE TEMPERATURA:   
+print ("CONVERSIÓN DE TEMPERATURA EN GRADOS CELSIOS A GRADOS FAHRENHEIT")
+
+Cels = float(input("Indique la temperatura en °C que desea convertir:\n  "))
+
+Fah = (Cels * 9/5) + 32
+print ("El resultado en grados Fahrenheit es:\n  ", Fah)
