@@ -1,0 +1,11 @@
+#10 DURACIÓN EN SEGUNDOS 
+print ("CALCULE LA DURACIÓN DE SU TIEMPO EN SEGUNDOS")
+
+HORA = float (input("Cuantas horas son:\n  "))
+MIN = float (input("Cuantos minutos son:\n  "))
+SEG = float (input("Cuantos segundo son:\n  "))
+
+H = HORA * 3600
+M = MIN * 60
+TOTAL = H + M + SEG
+print ("La duración total en segundos es:\n  ", TOTAL)
