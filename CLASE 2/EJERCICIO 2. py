@@ -1,0 +1,8 @@
+#2 ÁREA DE UN TRIÁNGULO:   
+print("CALCULAR EL ÁREA DE UN TRIÁNGULO")
+
+Base = float (input("Indique la Base del Triángulo:\n  "))
+Altura = float (input("Indique la Altura del Triángulo:\n  "))
+
+Area = (Base * Altura) / 2 
+print ("Área del Triángulo:\n  ", Area)
