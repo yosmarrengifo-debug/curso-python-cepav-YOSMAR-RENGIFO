@@ -1,5 +1,4 @@
 # 1 CALCULADORA SIMPLE:
-
 print ("CALCULADORA") 
 
 NUM1 = float (input("Escriba el Primer Número:\n  "))
