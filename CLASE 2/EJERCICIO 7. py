@@ -1,5 +1,4 @@
 #7 CALCULADORA DE DESCUENTO
-
 print ("CALCULE EL DESCUENTO DE SU PRODUCTO")
 
 PRE = float (input("Indique el precio del producto:\n  "))
