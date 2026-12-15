@@ -1,0 +1,9 @@
+#9 PROMEDIO DE NOTAS
+print  ("CALCULE SU PROMEDIO")
+
+NOT1 = float (input("Indique la primera nota:\n  "))
+NOT2 = float (input("Indique la segunda nota:\n  "))
+NOT3 = float (input("Indique la tercera nota:\n  "))
+
+PRO = (NOT1 + NOT2 + NOT3) / 3
+print ("Su promedio es:\n  ", PRO)
