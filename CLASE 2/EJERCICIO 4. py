@@ -1,0 +1,10 @@
+#4 NÚMERO PAR O IMPAR
+print ("DETERMINAR SI EL NÚMERO ES PAR O IMPAR")
+
+NUM = float (input("Escriba el número:\n  "))
+PoI = NUM % 2
+
+if PoI == 0:
+    print ("El número es Par")
+elif PoI == 1:
+    print ("El número es Impar")
