@@ -1,0 +1,17 @@
+# 1 CALCULADORA SIMPLE:
+print ("CALCULADORA") 
+
+NUM1 = float (input("Escriba el Primer Número:\n  "))
+NUM2 = float (input("Escriba el Segundo Número:\n  "))
+Ope = input("Escoja uno de los Siguientes Operadores: +, -, *, /:\n  ")
+
+if Ope == "+":
+    print ("Resultado:\n ", NUM1 + NUM2)
+elif Ope == "-":
+    print ("Resultado:\n  ", NUM1 - NUM2)
+elif Ope == "*":
+    print ("Resultado:\n  ", NUM1 * NUM2)
+elif Ope == "/":
+    print ("Resultado:\n  ", NUM1 / NUM2)
+else:
+    print ("ERROR")
