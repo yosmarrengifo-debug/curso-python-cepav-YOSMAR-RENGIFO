@@ -7,7 +7,7 @@ while True:
     try:
         USER = int(input("Escribe un  número que este entre 1 y 100:\n  "))
     except Exception as error:
-        print ("ERROR INESPERADO")
+        print (f"ERROR INESPERADO {error}")
         continue
     
     
