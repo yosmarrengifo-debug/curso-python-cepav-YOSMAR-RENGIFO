@@ -1,0 +1,11 @@
+#3 CALCULADORA FACTORIAL
+print ("CALCULE EL FACTORIAL DE UN NÚMERO")
+try:
+    NUM = int(input("Escriba un número entero, que no sea negativo:\n  "))
+        
+    FAC = 1
+    for N in range(1, NUM + 1):
+        FAC *= N
+        print (FAC)
+except Exception as error:
+    print (f"ERROR INESPERADO {error}")
