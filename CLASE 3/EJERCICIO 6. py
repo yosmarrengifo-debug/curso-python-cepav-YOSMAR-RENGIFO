@@ -1,0 +1,21 @@
+#6 CONTADOR DE VOCALES:
+print ("INGRESE UNA FRASE Y APARECERA LA CANTIDAD DE VOCALES QUE CONTIENE")
+while True:
+    try:
+        FRASE = input("Ingrese la frase:\n  ")
+        VOCALES = "aáAÁeéEÉiíIÍoóOÓuúUÚ"
+        VO = 0
+        
+        for v in FRASE:
+            if v in VOCALES:
+                VO += 1
+                
+        if VO == 0:
+            print ("Debe contener al menos una vocal")
+        elif VO != 1:
+            print ("Contiene", VO, "vocales")
+        elif VO == 1:
+            print ("Contiene 1 vocal")
+            break
+    except Exception as error:
+        print (f"ERROR INESPERADO: {error}")
