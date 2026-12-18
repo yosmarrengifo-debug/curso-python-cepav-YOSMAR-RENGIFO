@@ -24,17 +24,17 @@ while True:
                 CES += 1
 
         if CA < 8:
-            print("Debe contener minimo 8 caracteres")
+            print ("Debe contener minimo 8 caracteres")
         elif MAYUS == 0:
-            print("Debe contener al menos una letra mayuscula ")
+            print ("Debe contener al menos una letra mayuscula ")
         elif MINUS == 0:
-            print("Debe contener al menos una letra minuscula")
+            print ("Debe contener al menos una letra minuscula")
         elif NUM == 0:
-            print("Debe contener al menos un número")
+            print ("Debe contener al menos un número")
         elif CES == 0:
-            print("Debe contener al menos un carácter especial")
+            print ("Debe contener al menos un carácter especial")
         else:
-            print("CONTRASEÑA SEGURA ദി˃ᵕ˂) ")
+            print ("CONTRASEÑA SEGURA ദി˃ᵕ˂) ")
             break
     except Exception as error:
-        print(f"ERROR INESPERADO {error}")
+        print (f"ERROR INESPERADO {error}")
