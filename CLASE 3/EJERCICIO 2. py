@@ -1,6 +1,5 @@
 #2 PIEDRA, PAPEL Y TIJERAS
 print ("El JUEGO DE PIEDRA, PAPEL Y TIJERAS")
-
 import random as ppt
 while True:
     COMPU = ppt.choice(["Piedra", "Papel", "Tijeras"])
