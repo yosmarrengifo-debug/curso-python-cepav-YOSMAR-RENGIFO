@@ -1,0 +1,40 @@
+#5 VALIDACIÓN DE CONTRASEÑA
+print("COMPRUEBE SI SU CONTRASEÑA ES SEGURA")
+while True:
+    try:
+        PASSWD = input("Ingrese su contraseña:\n ")
+        CA = len(PASSWD)
+        ESPECIALES = "@#$%&*!?-_+=/.:;,"
+        MAYUS = 0
+        MINUS = 0
+        NUM = 0
+        CES = 0
+
+        for m in PASSWD:
+            if m.isupper():
+                MAYUS += 1
+        for mini in PASSWD:
+            if mini.islower():
+                MINUS += 1
+        for nums in PASSWD:
+            if nums.isdigit():
+                NUM += 1
+        for especial in PASSWD:
+            if especial in ESPECIALES:
+                CES += 1
+
+        if CA < 8:
+            print("Debe contener minimo 8 caracteres")
+        elif MAYUS == 0:
+            print("Debe contener al menos una letra mayuscula ")
+        elif MINUS == 0:
+            print("Debe contener al menos una letra minuscula")
+        elif NUM == 0:
+            print("Debe contener al menos un número")
+        elif CES == 0:
+            print("Debe contener al menos un carácter especial")
+        else:
+            print("CONTRASEÑA SEGURA ദി˃ᵕ˂) ")
+            break
+    except Exception as error:
+        print(f"ERROR INESPERADO {error}")
