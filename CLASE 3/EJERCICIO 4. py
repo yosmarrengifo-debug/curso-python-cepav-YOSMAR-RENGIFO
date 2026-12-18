@@ -1,0 +1,18 @@
+#4 TRIANGULO DE NÚMEROS
+print ("TRIANGULO DE NÚMEROS")
+while True:
+    try:
+        NUM = int(input("Escriba un número entero, que no sea negativo:\n  "))
+        ACUM=0
+        for N in range( 1, NUM + 1):            
+            DIG = len(str(N))
+            ACUM = ACUM * (10**DIG) + N
+            print (ACUM)
+        break
+    except Exception as error:
+        print (f"ERROR INESPERADO {error}")     
+
+        
+            
+   
+   
