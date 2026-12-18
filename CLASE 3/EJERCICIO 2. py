@@ -1,0 +1,24 @@
+#2 PIEDRA, PAPEL Y TIJERAS
+print ("El JUEGO DE PIEDRA, PAPEL Y TIJERAS")
+
+import random as ppt
+while True:
+    COMPU = ppt.choice(["Piedra", "Papel", "Tijeras"])
+    JUGADOR = input("Escoja Piedra, Papel o Tijeras:\n  ")
+
+    if COMPU == "Piedra" and JUGADOR == "Tijeras":
+        print ("Piedra gana")
+    elif COMPU == "Piedra" and JUGADOR == "Papel":
+        print ("Papel gana (•̀ᴗ-)و")
+    elif COMPU == "Papel" and JUGADOR == "Piedra":
+        print ("Papel gana")       
+    elif COMPU == "Papel" and JUGADOR == "Tijeras":
+        print ("Tijeras gana (•̀ᴗ-)و")        
+    elif COMPU == "Tijeras" and JUGADOR == "Papel":
+        print ("Tijeras gana")        
+    elif COMPU == "Tijeras" and JUGADOR == "Piedra":
+        print ("Piedra gana (•̀ᴗ-)و")        
+    elif COMPU == JUGADOR:
+        print ("Empate")
+    else:
+        print("ERROR, escriba Piedra Papel o Tijeras")
