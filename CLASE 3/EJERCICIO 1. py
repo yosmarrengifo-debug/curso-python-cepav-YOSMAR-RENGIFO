@@ -1,1 +1,20 @@
-hola
+#1 ADIVINA EL NÚMERO
+print ("ADIVINA UN NÚMERO ENTRE EL 1 Y EL 100")
+
+import random as num
+Aleatorio = num.randint(1, 100)
+while True:
+    try:
+        USER = int(input("Escribe un  número que este entre 1 y 100:\n  "))
+    except Exception as error:
+        print ("ERROR INESPERADO")
+        continue
+    
+    
+    if USER < Aleatorio:
+        print ("EL NÚMERO ES MAYOR QUE", USER)
+    elif USER > Aleatorio:   
+        print ("EL NÚMERO ES MENOR QUE", USER)
+    else: 
+        print ("¡", USER, "ES EL NÚMERO! ᐠ(ᐢᵕᐢ)ᐟ")
+        break
