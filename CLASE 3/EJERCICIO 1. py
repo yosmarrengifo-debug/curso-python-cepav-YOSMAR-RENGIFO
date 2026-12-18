@@ -1,6 +1,5 @@
 #1 ADIVINA EL NÚMERO
 print ("ADIVINA UN NÚMERO ENTRE EL 1 Y EL 100")
-
 import random as num
 Aleatorio = num.randint(1, 100)
 while True:
