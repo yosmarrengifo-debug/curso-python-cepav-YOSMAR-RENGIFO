@@ -3,7 +3,7 @@ print ("TRIANGULO DE NÚMEROS")
 while True:
     try:
         NUM = int(input("Escriba un número entero, que no sea negativo:\n  "))
-        ACUM=0
+        ACUM = 0
         for N in range( 1, NUM + 1):            
             DIG = len(str(N))
             ACUM = ACUM * (10**DIG) + N
